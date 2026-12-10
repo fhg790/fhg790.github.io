@@ -1,3 +1,52 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+    /* inter-500 - latin */
+    @font-face {
+        font-display: swap; 
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 500;
+        src: url('/src/fonts/inter-v20-latin-500.woff2') format('woff2');
+    }
+
+    /* inter-600 - latin */
+    @font-face {
+        font-display: swap; 
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 600;
+        src: url('/src/fonts/inter-v20-latin-600.woff2') format('woff2');
+    }
+
+    /* inter-700 - latin */
+    @font-face {
+        font-display: swap; 
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        src: url('/src/fonts/inter-v20-latin-700.woff2') format('woff2');
+    }
+}
+
+@layer components {
+  /* Inline SVG icons (replacement for Font Awesome webfont) */
+  .ico {
+    display: inline-block;
+    height: 1em;
+    width: auto;
+    flex-shrink: 0;
+    overflow: visible;
+    fill: currentColor;
+    vertical-align: -0.125em;
+  }
+}
+
+@layer utilities {
+  .hero-pattern {
+    @apply bg-sky-50;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230ea5e9' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+}

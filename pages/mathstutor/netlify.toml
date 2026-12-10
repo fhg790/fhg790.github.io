@@ -1,0 +1,7 @@
+# Used when the Netlify site's "Base directory" is set to pages/mathstutor
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

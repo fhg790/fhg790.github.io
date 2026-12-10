@@ -1,0 +1,3 @@
+# Old hero image URLs (indexed by Google Images) -> current image
+/src/img/sl1.webp  /src/img/sl1-720.webp  301!
+/src/img/sl1.png   /src/img/sl1-720.webp  301!
